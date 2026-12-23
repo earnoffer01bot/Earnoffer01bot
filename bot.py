@@ -1,6 +1,7 @@
+import os
 import telebot
 
-API TOKEN : 9038958730:AAF50f2JIDvB-FxFAAEhAv0Qg5Cqslqk8gQ
+API_TOKEN = os.environ["BOT_TOKEN"]
 bot = telebot.TeleBot(API_TOKEN)
 
 @bot.message_handler(commands=['start', 'help'])
